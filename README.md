@@ -11,9 +11,9 @@ A portfolio demo of BizLingo, a tool that helps English speakers read the busine
 - Show a thread summary and ask the suggested questions
 - Rename or delete conversations (reload to reset)
 
-## The full application (not included here)
+## The full application (in development, not included here)
 
-React and TypeScript front end, Express API, Prisma with PostgreSQL, Anthropic Claude, email verification and two-factor login codes, and AES-256-GCM encryption of stored messages.
+React and TypeScript front end, Express API, Prisma with PostgreSQL, Anthropic Claude, plus back-end code for email verification, two-factor login codes and AES-256-GCM encryption of stored messages. It has no login screen yet and is not launched.
 
 ## Run it
 
