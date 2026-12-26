@@ -1,0 +1,25 @@
+# BizLingo (demo)
+
+A portfolio demo of BizLingo, a tool that helps English speakers read the business intent behind Chinese chat messages.
+
+**This is a demo.** All names and messages are invented and all results are pre-written. There is no backend, no account, no AI call and no data collection.
+
+## What you can try
+
+- Open a sample chat and compare the literal translation with the interpretation
+- See the tone, confidence score and the reason behind each reading
+- Show a thread summary and ask the suggested questions
+- Rename or delete conversations (reload to reset)
+
+## The full application (not included here)
+
+React and TypeScript front end, Express API, Prisma with PostgreSQL, Anthropic Claude, email verification and two-factor login codes, and AES-256-GCM encryption of stored messages.
+
+## Run it
+
+    npm install
+    npm run dev
+
+Built with AI coding assistants.
+
+Copyright 2026 Fuyuko Viper. All rights reserved.
