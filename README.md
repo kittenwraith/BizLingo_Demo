@@ -15,10 +15,39 @@ A portfolio demo of BizLingo, a tool that helps English speakers read the busine
 
 React and TypeScript front end, Express API, Prisma with PostgreSQL, Anthropic Claude, plus back-end code for email verification, two-factor login codes and AES-256-GCM encryption of stored messages. It has no login screen yet and is not launched.
 
-## Run it
+## Install and run locally
 
-    npm install
-    npm run dev
+You need [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/) 18 or 20+ (npm comes with Node). No database, API key or `.env` file is needed.
+
+1. Clone the repository (you need access, since it is private) and open the folder:
+
+   ```bash
+   git clone https://github.com/kittenwraith/BizLingo-demo.git
+   cd BizLingo-demo
+   ```
+
+2. Install the dependencies (this needs an internet connection):
+
+   ```bash
+   npm install
+   ```
+
+3. Start the demo:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Open the address shown in the terminal, usually <http://localhost:5173>. Press `Ctrl+C` in the terminal to stop it.
+
+### Optional: production build
+
+```bash
+npm run build
+npm run preview
+```
+
+The build goes into the `dist` folder. Open the address that `preview` prints.
 
 Built with cowrking AI coding assistants.
 
