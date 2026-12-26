@@ -49,6 +49,6 @@ npm run preview
 
 The build goes into the `dist` folder. Open the address that `preview` prints.
 
-Built with cowrking AI coding assistants.
+Built coworking with AI coding agents.
 
 Copyright 2026 Fuyuko Viper. All rights reserved.
