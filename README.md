@@ -20,6 +20,6 @@ React and TypeScript front end, Express API, Prisma with PostgreSQL, Anthropic C
     npm install
     npm run dev
 
-Built with AI coding assistants.
+Built with cowrking AI coding assistants.
 
 Copyright 2026 Fuyuko Viper. All rights reserved.
