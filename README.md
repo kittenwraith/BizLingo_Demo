@@ -17,7 +17,7 @@ React and TypeScript front end, Express API, Prisma with PostgreSQL, Anthropic C
 
 ## Install and run locally
 
-You need [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/) 18 or 20+ (npm comes with Node). No database, API key or `.env` file is needed.
+You need [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/) 20.19+ or 22.12+ (npm comes with Node). No database, API key or `.env` file is needed.
 
 1. Clone the repository and open the folder:
 
