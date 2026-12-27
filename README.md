@@ -19,7 +19,7 @@ React and TypeScript front end, Express API, Prisma with PostgreSQL, Anthropic C
 
 You need [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/) 18 or 20+ (npm comes with Node). No database, API key or `.env` file is needed.
 
-1. Clone the repository (you need access, since it is private) and open the folder:
+1. Clone the repository and open the folder:
 
    ```bash
    git clone https://github.com/kittenwraith/BizLingo-demo.git
