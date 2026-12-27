@@ -22,8 +22,8 @@ You need [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/) 18 or 20
 1. Clone the repository and open the folder:
 
    ```bash
-   git clone https://github.com/kittenwraith/BizLingo-demo.git
-   cd BizLingo-demo
+   git clone https://github.com/kittenwraith/BizLingo_Demo.git
+   cd BizLingo_Demo
    ```
 
 2. Install the dependencies (this needs an internet connection):
